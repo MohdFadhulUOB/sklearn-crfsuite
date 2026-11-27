@@ -1,0 +1,24 @@
+Environment
+  python           3.12.4
+  platform         Windows-11-10.0.26300-SP0
+  scikit-learn     1.9.1
+  nltk             3.10.4
+Train sentences: 8323 | Test sentences: 1517
+
+Weighted F1 (no 'O'): 0.7965   (documented baseline: 0.7698)
+
+              precision    recall  f1-score   support
+
+       B-LOC      0.810     0.784     0.797      1084
+       I-LOC      0.690     0.637     0.662       325
+      B-MISC      0.731     0.569     0.640       339
+      I-MISC      0.699     0.589     0.639       557
+       B-ORG      0.807     0.832     0.820      1400
+       I-ORG      0.852     0.786     0.818      1104
+       B-PER      0.850     0.884     0.867       735
+       I-PER      0.893     0.943     0.917       634
+
+   micro avg      0.813     0.787     0.799      6178
+   macro avg      0.791     0.753     0.770      6178
+weighted avg      0.809     0.787     0.796      6178
+
