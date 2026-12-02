@@ -1,0 +1,445 @@
+{
+ "improved": {
+  "confusion": {
+   "LOC": {
+    "LOC": 833,
+    "PER": 34,
+    "boundary": 55,
+    "ORG": 140,
+    "missed": 18,
+    "MISC": 4
+   },
+   "MISC": {
+    "MISC": 171,
+    "ORG": 64,
+    "boundary": 51,
+    "LOC": 20,
+    "missed": 26,
+    "PER": 8
+   },
+   "ORG": {
+    "ORG": 1158,
+    "LOC": 91,
+    "PER": 41,
+    "boundary": 72,
+    "missed": 12,
+    "MISC": 26
+   },
+   "PER": {
+    "PER": 662,
+    "missed": 7,
+    "boundary": 9,
+    "LOC": 28,
+    "ORG": 27,
+    "MISC": 2
+   }
+  },
+  "spurious": {
+   "PER": 2,
+   "ORG": 25,
+   "LOC": 4,
+   "MISC": 7
+  },
+  "boundary_detail": [
+   [
+    "ORG",
+    "too_long",
+    "same type",
+    29
+   ],
+   [
+    "LOC",
+    "too_long",
+    "type also wrong",
+    23
+   ],
+   [
+    "MISC",
+    "too_short",
+    "same type",
+    23
+   ],
+   [
+    "ORG",
+    "split",
+    "type also wrong",
+    12
+   ],
+   [
+    "MISC",
+    "too_short",
+    "type also wrong",
+    11
+   ],
+   [
+    "LOC",
+    "too_short",
+    "same type",
+    11
+   ],
+   [
+    "ORG",
+    "too_short",
+    "type also wrong",
+    8
+   ],
+   [
+    "LOC",
+    "too_long",
+    "same type",
+    8
+   ],
+   [
+    "ORG",
+    "too_long",
+    "type also wrong",
+    8
+   ],
+   [
+    "ORG",
+    "too_short",
+    "same type",
+    7
+   ],
+   [
+    "LOC",
+    "split",
+    "same type",
+    7
+   ],
+   [
+    "MISC",
+    "too_long",
+    "type also wrong",
+    7
+   ],
+   [
+    "LOC",
+    "too_short",
+    "type also wrong",
+    6
+   ],
+   [
+    "ORG",
+    "split",
+    "same type",
+    6
+   ],
+   [
+    "MISC",
+    "too_long",
+    "same type",
+    5
+   ],
+   [
+    "PER",
+    "too_short",
+    "same type",
+    3
+   ],
+   [
+    "MISC",
+    "shifted",
+    "same type",
+    3
+   ],
+   [
+    "PER",
+    "too_long",
+    "same type",
+    2
+   ],
+   [
+    "MISC",
+    "split",
+    "type also wrong",
+    2
+   ],
+   [
+    "ORG",
+    "shifted",
+    "same type",
+    2
+   ],
+   [
+    "PER",
+    "too_long",
+    "type also wrong",
+    2
+   ],
+   [
+    "PER",
+    "split",
+    "same type",
+    2
+   ]
+  ],
+  "case_counts": {
+   "LOC->ORG": 140,
+   "ORG->LOC": 91,
+   "MISC->ORG": 64,
+   "ORG->PER": 41,
+   "ORG boundary too_long": 37,
+   "LOC->PER": 34,
+   "MISC boundary too_short": 34,
+   "LOC boundary too_long": 31,
+   "PER->LOC": 28,
+   "PER->ORG": 27,
+   "MISC missed": 26,
+   "ORG->MISC": 26,
+   "spurious ORG": 25,
+   "MISC->LOC": 20,
+   "ORG boundary split": 18,
+   "LOC missed": 18,
+   "LOC boundary too_short": 17,
+   "ORG boundary too_short": 15,
+   "MISC boundary too_long": 12,
+   "ORG missed": 12,
+   "MISC->PER": 8,
+   "PER missed": 7,
+   "LOC boundary split": 7,
+   "spurious MISC": 7,
+   "PER boundary too_long": 4,
+   "spurious LOC": 4,
+   "LOC->MISC": 4,
+   "PER boundary too_short": 3,
+   "MISC boundary shifted": 3,
+   "PER->MISC": 2,
+   "MISC boundary split": 2,
+   "spurious PER": 2,
+   "ORG boundary shifted": 2,
+   "PER boundary split": 2
+  }
+ },
+ "baseline": {
+  "confusion": {
+   "LOC": {
+    "LOC": 844,
+    "PER": 35,
+    "boundary": 59,
+    "ORG": 131,
+    "missed": 9,
+    "MISC": 6
+   },
+   "MISC": {
+    "MISC": 173,
+    "missed": 31,
+    "ORG": 57,
+    "boundary": 52,
+    "PER": 9,
+    "LOC": 18
+   },
+   "ORG": {
+    "ORG": 1120,
+    "LOC": 99,
+    "boundary": 84,
+    "missed": 22,
+    "PER": 55,
+    "MISC": 20
+   },
+   "PER": {
+    "PER": 646,
+    "missed": 10,
+    "boundary": 14,
+    "ORG": 23,
+    "LOC": 40,
+    "MISC": 2
+   }
+  },
+  "spurious": {
+   "ORG": 31,
+   "LOC": 5,
+   "MISC": 7,
+   "PER": 2
+  },
+  "boundary_detail": [
+   [
+    "ORG",
+    "too_long",
+    "same type",
+    28
+   ],
+   [
+    "MISC",
+    "too_short",
+    "same type",
+    25
+   ],
+   [
+    "LOC",
+    "too_long",
+    "type also wrong",
+    24
+   ],
+   [
+    "ORG",
+    "split",
+    "type also wrong",
+    17
+   ],
+   [
+    "LOC",
+    "too_short",
+    "type also wrong",
+    12
+   ],
+   [
+    "ORG",
+    "too_short",
+    "same type",
+    12
+   ],
+   [
+    "LOC",
+    "too_short",
+    "same type",
+    11
+   ],
+   [
+    "ORG",
+    "too_long",
+    "type also wrong",
+    11
+   ],
+   [
+    "MISC",
+    "too_short",
+    "type also wrong",
+    9
+   ],
+   [
+    "MISC",
+    "too_long",
+    "same type",
+    9
+   ],
+   [
+    "LOC",
+    "too_long",
+    "same type",
+    9
+   ],
+   [
+    "ORG",
+    "too_short",
+    "type also wrong",
+    8
+   ],
+   [
+    "ORG",
+    "split",
+    "same type",
+    6
+   ],
+   [
+    "MISC",
+    "split",
+    "type also wrong",
+    4
+   ],
+   [
+    "PER",
+    "too_short",
+    "same type",
+    4
+   ],
+   [
+    "PER",
+    "too_long",
+    "same type",
+    3
+   ],
+   [
+    "LOC",
+    "split",
+    "same type",
+    3
+   ],
+   [
+    "MISC",
+    "too_long",
+    "type also wrong",
+    3
+   ],
+   [
+    "PER",
+    "too_long",
+    "type also wrong",
+    3
+   ],
+   [
+    "PER",
+    "split",
+    "same type",
+    2
+   ],
+   [
+    "PER",
+    "shifted",
+    "type also wrong",
+    2
+   ],
+   [
+    "ORG",
+    "shifted",
+    "same type",
+    1
+   ],
+   [
+    "MISC",
+    "split",
+    "same type",
+    1
+   ],
+   [
+    "ORG",
+    "shifted",
+    "type also wrong",
+    1
+   ],
+   [
+    "MISC",
+    "shifted",
+    "same type",
+    1
+   ]
+  ],
+  "case_counts": {
+   "LOC->ORG": 131,
+   "ORG->LOC": 99,
+   "MISC->ORG": 57,
+   "ORG->PER": 55,
+   "PER->LOC": 40,
+   "ORG boundary too_long": 39,
+   "LOC->PER": 35,
+   "MISC boundary too_short": 34,
+   "LOC boundary too_long": 33,
+   "MISC missed": 31,
+   "spurious ORG": 31,
+   "PER->ORG": 23,
+   "ORG boundary split": 23,
+   "LOC boundary too_short": 23,
+   "ORG missed": 22,
+   "ORG->MISC": 20,
+   "ORG boundary too_short": 20,
+   "MISC->LOC": 18,
+   "MISC boundary too_long": 12,
+   "PER missed": 10,
+   "LOC missed": 9,
+   "MISC->PER": 9,
+   "spurious MISC": 7,
+   "PER boundary too_long": 6,
+   "LOC->MISC": 6,
+   "MISC boundary split": 5,
+   "spurious LOC": 5,
+   "PER boundary too_short": 4,
+   "LOC boundary split": 3,
+   "PER->MISC": 2,
+   "ORG boundary shifted": 2,
+   "PER boundary split": 2,
+   "spurious PER": 2,
+   "PER boundary shifted": 2,
+   "MISC boundary shifted": 1
+  }
+ }
+}
