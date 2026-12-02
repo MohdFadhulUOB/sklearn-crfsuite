@@ -1,0 +1,6 @@
+{
+  "features": "+affixes+shape+win2",
+  "c1": 0.1,
+  "c2": 0.05,
+  "selected_on": "esp.testa entity micro F1"
+}
